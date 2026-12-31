@@ -108,10 +108,50 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ## 5. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :
+- **Défi choisi** (A, B, C ou D) : B
 - **Démarche suivie** :
+  - Redéfinir les variables dans css/style.css
+  ```css
+    :root {
+    --itu-bleu: #222E76;
+    --itu-vert: #76B729;
+
+    --bs-primary: var(--itu-bleu);
+    --bs-primary-rgb: 34, 46, 118;
+    --bs-secondary: var(--itu-vert);
+    --bs-secondary-rgb: 118, 183, 41;
+
+    --bs-link-color: var(--itu-bleu);
+    --bs-link-color-rgb: 34, 46, 118;
+    --bs-link-hover-color: #1b255e;
+    --bs-link-hover-color-rgb: 27, 37, 94;
+    }
+    ```
+  - Surcharger les boutons, qui ont leurs propres variables :
+  ```css
+    .btn-primary {
+    --bs-btn-bg: var(--itu-bleu);
+    --bs-btn-border-color: var(--itu-bleu);
+    --bs-btn-hover-bg: #1d2764;
+    --bs-btn-hover-border-color: #1b255e;
+    --bs-btn-active-bg: #1b255e;
+    --bs-btn-active-border-color: #1a235a;
+    --bs-btn-disabled-bg: var(--itu-bleu);
+    --bs-btn-disabled-border-color: var(--itu-bleu);
+    }
+
+    .btn-outline-primary {
+    --bs-btn-color: var(--itu-bleu);
+    --bs-btn-border-color: var(--itu-bleu);
+    --bs-btn-hover-bg: var(--itu-bleu);
+    --bs-btn-hover-border-color: var(--itu-bleu);
+    --bs-btn-active-bg: var(--itu-bleu);
+    --bs-btn-active-border-color: var(--itu-bleu);
+    }
+    ```
+
 - **Résultat** (captures dans `journal/seance-01/captures/`) :
-- **Limites constatées** :
+- **Limites constatées** : Pas de calcul automatique des nuances. Les couleurs de survol et d'état actif doivent être choisies à la main.
 
 Pour le défi C (Tailwind), complétez la comparaison :
 
@@ -128,25 +168,26 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 **1. Quatre balises sémantiques de structure et leur rôle**
 
-> 
+> `footer` : pied de page, `header` : en-tete, `main` : contenu principal, `nav` : navigation.
 
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**
 
-> 
+> On associe `label` et champ avec `for` et `id` pour ameliorer l'accessibilite et permettre aux utilisateurs de cliquer sur le libelle pour activer le champ correspondant.
 
 **3. Effet de `col-md-6` à 500 px, puis à 900 px**
 
-> 
+> Effet a 500 px : la colonne occupe toute la largeur (12 colonnes). Effet a 900 px : la colonne occupe la moitie de la largeur (6 colonnes).
 
 **4. Différence entre `container` et `container-fluid`**
 
-> 
+> difference : `container` a une largeur maximale fixe et est centre, tandis que `container-fluid` occupe toute la largeur de l'ecran.
 
 **5. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
-> 
+> Entre `style.css` et Bootstrap, la priorité est donnée à `style.css` car il est chargé après Bootstrap, ce qui permet de surcharger les styles par défaut de Bootstrap.
 
 **6. Intérêt et coût d'un framework CSS**
+Bootstrap est rentable pour un prototype, un tableau de bord ou une application CRUD. Pour une petite page ou une identite visuelle tres particuliere, un CSS ecrit a la main (Flexbox et Grid) est souvent plus leger et plus simple e maitriser.
 
 > 
 

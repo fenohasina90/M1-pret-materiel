@@ -1,0 +1,40 @@
+:root {
+  --itu-bleu: #222E76;
+  --itu-vert: #76B729;
+
+  --bs-primary: var(--itu-bleu);
+  --bs-primary-rgb: 34, 46, 118;
+  --bs-secondary: var(--itu-vert);
+  --bs-secondary-rgb: 118, 183, 41;
+
+  --bs-link-color: var(--itu-bleu);
+  --bs-link-color-rgb: 34, 46, 118;
+  --bs-link-hover-color: #1b255e;
+  --bs-link-hover-color-rgb: 27, 37, 94;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--itu-bleu);
+  --bs-btn-border-color: var(--itu-bleu);
+  --bs-btn-hover-bg: #1d2764;
+  --bs-btn-hover-border-color: #1b255e;
+  --bs-btn-active-bg: #1b255e;
+  --bs-btn-active-border-color: #1a235a;
+  --bs-btn-disabled-bg: var(--itu-bleu);
+  --bs-btn-disabled-border-color: var(--itu-bleu);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--itu-bleu);
+  --bs-btn-border-color: var(--itu-bleu);
+  --bs-btn-hover-bg: var(--itu-bleu);
+  --bs-btn-hover-border-color: var(--itu-bleu);
+  --bs-btn-active-bg: var(--itu-bleu);
+  --bs-btn-active-border-color: var(--itu-bleu);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--itu-bleu);
+  box-shadow: 0 0 0 .25rem rgba(34, 46, 118, .25);
+}
