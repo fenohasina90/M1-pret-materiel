@@ -34,9 +34,9 @@ Une ligne par étape, remplie pendant le travail.
 |---|---|---|---|---|
 | 15:50| 1 | remplissage des elements manquants dans la page `liste.html` | Aucun| |
 | 16:00| 2 | remplissage des elements manquants dans le formulaire `formulaire.html` | Aucun| |
-| | 3 | | | |
-| | 4 | | | |
-| | 5 | | | |
+| 16:15| 3 | Ajout du style bootstrap de la page `liste.html` et de la page `formulaire.html` | La mise en place du bouton de repliement de navigation | mise en place du composant Collapse de Bootstrap |
+| 16:50 | Capture d'ecran des pages `liste.html` et `formulaire.html` selon la largeur souhaitée | | | |
+| 16:55| 5 | Construction de la page de détail `detail.html` | | |
 | | 6 | | | |
 
 ### Questions posées par le TP
