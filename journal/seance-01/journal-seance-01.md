@@ -51,7 +51,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : La navigation se replie à une largeur inférieure à 768px. La classe qui commande ce seuil est `navbar-expand-md`.
 
 ---
 
@@ -61,13 +61,28 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
+- **Partie / niveau** : partie3 / niveau 2
+- **Essai seul avant le prompt** (durée, résultat) : 15 minutes, le bouton de repliement de la navigation ne s'affiche pas.
+- **Prompt envoyé** : Avec Bootstrap 5, j'ai créé une barre de navigation avec un bouton de repliement. Cependant, le bouton ne s'affiche pas lorsque la fenêtre est réduite. Comment puis-je résoudre ce problème ?
+- **Réponse retenue** (résumé) : Le repliement repose sur le composant Collapse de Bootstrap.
+  ```html
+    <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menuPrincipal"
+        aria-controls="menuPrincipal"
+        aria-expanded="false"
+        aria-label="Afficher le menu">
+        <span class="navbar-toggler-icon"></span> 
+    </button>
+
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+    <!-- liens du menu -->
+    </div>
+  ```
 - **Réponse rejetée ou modifiée**, avec la raison :
 - **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Apprentissage** (une phrase, avec vos mots) : 
+  Il faut maitriser le fonctionnement du composant Collapse de Bootstrap pour que le bouton de repliement fonctionne correctement. 
 
 ### Échange n° 2
 
