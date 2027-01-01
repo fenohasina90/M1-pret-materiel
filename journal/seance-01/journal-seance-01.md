@@ -187,37 +187,36 @@ Pour le défi C (Tailwind), complétez la comparaison :
 > Entre `style.css` et Bootstrap, la priorité est donnée à `style.css` car il est chargé après Bootstrap, ce qui permet de surcharger les styles par défaut de Bootstrap.
 
 **6. Intérêt et coût d'un framework CSS**
-Bootstrap est rentable pour un prototype, un tableau de bord ou une application CRUD. Pour une petite page ou une identite visuelle tres particuliere, un CSS ecrit a la main (Flexbox et Grid) est souvent plus leger et plus simple e maitriser.
 
-> 
+> Bootstrap est rentable pour un prototype, un tableau de bord ou une application CRUD. Pour une petite page ou une identite visuelle tres particuliere, un CSS ecrit a la main (Flexbox et Grid) est souvent plus leger et plus simple e maitriser.
 
 ---
 
 ## 7. Bilan
 
-- **Une notion maintenant claire** :
+- **Une notion maintenant claire** : Les balises semantiques et leur utilite. L'utilisation de Bootstrap pour la mise en page et la reactivite.
 - **Une notion encore floue** :
 - **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
-- **Part du travail assistée par l'IA** (estimation en %) :
+- **Part du travail assistée par l'IA** (estimation en %) : 10%
 - **Question à poser en début de séance 2** :
 
 ### Niveau perçu après la séance
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☐ | ☒ |
+| Formulaire HTML | ☐ | ☐ | ☐ | ☒ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☒ | ☐ |
+| Grille Bootstrap | ☐ | ☐ | ☒ | ☐ |
+| Tests responsive | ☐ | ☐ | ☒ | ☐ |
 
 ---
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Pages validées sans erreur
-- [ ] Numéro ETU renseigné en tête de journal
-- [ ] Journal placé dans `journal/seance-01/` du dépôt public
-- [ ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
-- [ ] Sources placées dans `seance-01/`, commits poussés
-- [ ] Tag `seance-01` créé et poussé
+- [x] Pages validées sans erreur
+- [x] Numéro ETU renseigné en tête de journal
+- [x] Journal placé dans `journal/seance-01/` du dépôt public
+- [x] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
+- [x] Sources placées dans `seance-01/`, commits poussés
+- [x] Tag `seance-01` créé et poussé
